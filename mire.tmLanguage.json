@@ -109,8 +109,16 @@
       ]
     },
     "keywords": {
-      "name": "keyword.control.mire",
-      "match": "\\b(?:as|at|break|continue|do|else|extends|find|for|if|impl|in|load!?|match|module|pub|return|set|struct|trait|unsafe|use!?|while)\\b|enum|where|override|pure"
+      "patterns": [
+        {
+          "name": "keyword.control.mire",
+          "match": "\\b(?:as|at|break|continue|do|else|extends|find|for|if|impl|in|match|module|pub|return|set|struct|trait|skill|unsafe|while|enum|where|override|pure|cons)\\b"
+        },
+        {
+          "name": "keyword.control.mire",
+          "match": "\\b(?:load|use)!?\\b"
+        }
+      ]
     },
     "types": {
       "patterns": [
