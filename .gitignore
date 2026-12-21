@@ -1,1 +1,4 @@
 .DS_Store
+
+# The contributor record is not part of the package (removed from history by decision of the PM)
+CONTRIBUTORS.md

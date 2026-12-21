@@ -25,4 +25,4 @@ All notable changes to the Mire Grammar project will be documented in this file.
 - Pre-release versions and historical changes are tracked in git history
 
 ## Unreleased
-- Planned improvements and bug fixes
+- **Keywords match the compiler.** The grammar now highlights `skill` and `cons`, which were missing, and separates `load`/`use` (with the optional trailing `!`) from the plain words of the language, so a macro call is highlighted like the macro it is.
